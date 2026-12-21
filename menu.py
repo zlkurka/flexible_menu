@@ -30,6 +30,9 @@ def menu(options: list | dict, menu_text: str, enter_option: str = "", show_defi
         if show_definition and type(options) == dict:
             print(f" ({options.get(list_item)})", end="")
 
+        # if show_attribute:
+            # print(f", ({list_item.attribute})", end="")
+
         print()
         # Will print like "A) Squid"
 
