@@ -1,6 +1,6 @@
 # Flexible Menu
 
-This is a simple, terminal-based menu function that is easy to use in many different terminal-based projects. Simply add the “menu.py” file to your project and import the function via `from menu import menu`. I hope you find it as helpful as I have! The menu display (I believe) as many options as lines of output your terminal can display, or 
+This is a simple, terminal-based menu function that is easy to use in many different terminal-based projects. Simply add the “menu.py” file to your project and import the function via `from menu import menu`. The menu display as many options as lines of output your terminal can display, or (I believe) until the numbers get so large that Python will simply break. I hope you find it as helpful as I have! 
 
 
 ---
